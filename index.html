@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baixar Thumbnail do YouTube</title>
+  <meta name="description" content="Cole o link de um vídeo do YouTube e baixe a thumbnail em várias resoluções.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Baixar <span>Thumbnail</span> do YouTube</h1>
+      <p>Cole o link do vídeo e escolha a resolução.</p>
+    </header>
+
+    <form id="form" novalidate>
+      <label for="url" class="sr-only">Link do vídeo</label>
+      <input id="url" type="url" inputmode="url" autocomplete="off"
+             placeholder="https://www.youtube.com/watch?v=..." autofocus>
+      <button type="submit">Buscar</button>
+    </form>
+
+    <p id="status" role="status" aria-live="polite"></p>
+
+    <section id="results" aria-label="Thumbnails encontradas"></section>
+
+    <footer>
+      As thumbnails pertencem aos seus autores. Use respeitando os direitos autorais.
+      Este site não é afiliado ao YouTube.
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
